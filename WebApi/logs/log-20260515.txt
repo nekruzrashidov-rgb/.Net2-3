@@ -1,0 +1,142 @@
+2026-05-15 15:33:27.767 +05:00 [INF] Now listening on: http://localhost:5187
+2026-05-15 15:33:27.831 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-15 15:33:27.834 +05:00 [INF] Hosting environment: Development
+2026-05-15 15:33:27.838 +05:00 [INF] Content root path: C:\Users\2026\OneDrive\Desktop\.Net1\week2\Less-3\cw\WebApi
+2026-05-15 15:33:41.278 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/ - null null
+2026-05-15 15:33:41.342 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-05-15 15:33:41.746 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/ - 404 0 null 469.3442ms
+2026-05-15 15:33:41.867 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5187/, Response status code: 404
+2026-05-15 15:33:48.620 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/index.html - null null
+2026-05-15 15:33:48.713 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/index.html - 304 null null 93.9043ms
+2026-05-15 15:33:48.730 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui.css - null null
+2026-05-15 15:33:48.733 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui-bundle.js - null null
+2026-05-15 15:33:48.733 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/index.js - null null
+2026-05-15 15:33:48.733 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/index.css - null null
+2026-05-15 15:33:48.733 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui-standalone-preset.js - null null
+2026-05-15 15:33:48.751 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/index.js - 304 null null 18.4747ms
+2026-05-15 15:33:48.760 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui.css - 304 null null 29.3544ms
+2026-05-15 15:33:48.760 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/index.css - 304 null null 26.9016ms
+2026-05-15 15:33:48.769 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui-standalone-preset.js - 304 null null 35.8075ms
+2026-05-15 15:33:48.769 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui-bundle.js - 304 null null 35.8152ms
+2026-05-15 15:33:49.019 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/v1/swagger.json - null null
+2026-05-15 15:33:49.158 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 139.3736ms
+2026-05-15 15:33:56.340 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/api/(cars) - null null
+2026-05-15 15:33:56.349 +05:00 [INF] Executing endpoint 'WebApi.Controllers.CarController.GetCars (WebApi)'
+2026-05-15 15:33:56.384 +05:00 [INF] Route matched with {action = "GetCars", controller = "Car"}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[Infrastructure.Dtos.CarDto.GetCarsDto]] GetCars() on controller WebApi.Controllers.CarController (WebApi).
+2026-05-15 15:33:58.205 +05:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[Infrastructure.Dtos.CarDto.GetCarsDto, Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-15 15:33:58.232 +05:00 [INF] Executed action WebApi.Controllers.CarController.GetCars (WebApi) in 1836.2629ms
+2026-05-15 15:33:58.237 +05:00 [INF] Executed endpoint 'WebApi.Controllers.CarController.GetCars (WebApi)'
+2026-05-15 15:33:58.241 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/api/(cars) - 200 null application/json; charset=utf-8 1900.8456ms
+2026-05-15 15:35:54.368 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/api/(customers) - null null
+2026-05-15 15:35:54.378 +05:00 [INF] Executing endpoint 'WebApi.Controllers.CustomerController.GetCustomers (WebApi)'
+2026-05-15 15:35:54.393 +05:00 [INF] Route matched with {action = "GetCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[Infrastructure.Dtos.CustomerDto.GetCustomerDto]] GetCustomers() on controller WebApi.Controllers.CustomerController (WebApi).
+2026-05-15 15:35:54.425 +05:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[Infrastructure.Dtos.CustomerDto.GetCustomerDto, Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-15 15:35:54.430 +05:00 [INF] Executed action WebApi.Controllers.CustomerController.GetCustomers (WebApi) in 32.0665ms
+2026-05-15 15:35:54.433 +05:00 [INF] Executed endpoint 'WebApi.Controllers.CustomerController.GetCustomers (WebApi)'
+2026-05-15 15:35:54.437 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/api/(customers) - 200 null application/json; charset=utf-8 69.0187ms
+2026-05-15 15:36:03.288 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/api/(rentals) - null null
+2026-05-15 15:36:03.296 +05:00 [INF] Executing endpoint 'WebApi.Controllers.RentalsController.GetRental (WebApi)'
+2026-05-15 15:36:03.319 +05:00 [INF] Route matched with {action = "GetRental", controller = "Rentals"}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[Infrastructure.Dtos.RentalsDto.GetRentalDto]] GetRental() on controller WebApi.Controllers.RentalsController (WebApi).
+2026-05-15 15:36:03.339 +05:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[Infrastructure.Dtos.RentalsDto.GetRentalDto, Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-15 15:36:03.345 +05:00 [INF] Executed action WebApi.Controllers.RentalsController.GetRental (WebApi) in 20.9627ms
+2026-05-15 15:36:03.348 +05:00 [INF] Executed endpoint 'WebApi.Controllers.RentalsController.GetRental (WebApi)'
+2026-05-15 15:36:03.352 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/api/(rentals) - 200 null application/json; charset=utf-8 63.5886ms
+2026-05-15 15:36:17.676 +05:00 [INF] Request starting HTTP/1.1 DELETE http://localhost:5187/api/(rentals)?id=11 - null null
+2026-05-15 15:36:17.699 +05:00 [INF] Executing endpoint 'WebApi.Controllers.RentalsController.DeleteRental (WebApi)'
+2026-05-15 15:36:17.725 +05:00 [INF] Route matched with {action = "DeleteRental", controller = "Rentals"}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Boolean] DeleteRental(Int32) on controller WebApi.Controllers.RentalsController (WebApi).
+2026-05-15 15:36:17.803 +05:00 [INF] Executing ObjectResult, writing value of type 'System.Boolean'.
+2026-05-15 15:36:17.810 +05:00 [INF] Executed action WebApi.Controllers.RentalsController.DeleteRental (WebApi) in 79.8595ms
+2026-05-15 15:36:17.815 +05:00 [INF] Executed endpoint 'WebApi.Controllers.RentalsController.DeleteRental (WebApi)'
+2026-05-15 15:36:17.822 +05:00 [INF] Request finished HTTP/1.1 DELETE http://localhost:5187/api/(rentals)?id=11 - 200 null application/json; charset=utf-8 146.2702ms
+2026-05-15 15:53:58.727 +05:00 [INF] Application is shutting down...
+2026-05-15 15:54:19.366 +05:00 [INF] Now listening on: http://localhost:5187
+2026-05-15 15:54:19.414 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-15 15:54:19.416 +05:00 [INF] Hosting environment: Development
+2026-05-15 15:54:19.418 +05:00 [INF] Content root path: C:\Users\2026\OneDrive\Desktop\.Net1\week2\Less-3\cw\WebApi
+2026-05-15 15:54:23.605 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/ - null null
+2026-05-15 15:54:23.745 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-05-15 15:54:23.765 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/ - 404 0 null 162.0405ms
+2026-05-15 15:54:23.798 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5187/, Response status code: 404
+2026-05-15 15:54:32.072 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/index.html - null null
+2026-05-15 15:54:32.199 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/index.html - 304 null null 127.4616ms
+2026-05-15 15:54:32.217 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui.css - null null
+2026-05-15 15:54:32.223 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/index.css - null null
+2026-05-15 15:54:32.223 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui-bundle.js - null null
+2026-05-15 15:54:32.223 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui-standalone-preset.js - null null
+2026-05-15 15:54:32.224 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/index.js - null null
+2026-05-15 15:54:32.279 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui.css - 304 null null 62.4124ms
+2026-05-15 15:54:32.279 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/index.css - 304 null null 55.723ms
+2026-05-15 15:54:32.291 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui-bundle.js - 304 null null 68.1052ms
+2026-05-15 15:54:32.294 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui-standalone-preset.js - 304 null null 70.4327ms
+2026-05-15 15:54:32.306 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/index.js - 304 null null 82.0634ms
+2026-05-15 15:54:32.549 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/v1/swagger.json - null null
+2026-05-15 15:54:32.698 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 149.1658ms
+2026-05-15 15:54:39.248 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/api/(cars) - null null
+2026-05-15 15:54:39.264 +05:00 [INF] Executing endpoint 'WebApi.Controllers.CarController.GetCars (WebApi)'
+2026-05-15 15:54:39.296 +05:00 [INF] Route matched with {action = "GetCars", controller = "Car"}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[Infrastructure.Dtos.CarDto.GetCarsDto]] GetCars() on controller WebApi.Controllers.CarController (WebApi).
+2026-05-15 15:54:39.804 +05:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[Infrastructure.Dtos.CarDto.GetCarsDto, Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-15 15:54:39.844 +05:00 [INF] Executed action WebApi.Controllers.CarController.GetCars (WebApi) in 535.1167ms
+2026-05-15 15:54:39.849 +05:00 [INF] Executed endpoint 'WebApi.Controllers.CarController.GetCars (WebApi)'
+2026-05-15 15:54:39.853 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/api/(cars) - 200 null application/json; charset=utf-8 605.3532ms
+2026-05-15 15:54:53.473 +05:00 [INF] Application is shutting down...
+2026-05-15 15:55:31.787 +05:00 [INF] Now listening on: http://localhost:5187
+2026-05-15 15:55:31.837 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-15 15:55:31.839 +05:00 [INF] Hosting environment: Development
+2026-05-15 15:55:31.840 +05:00 [INF] Content root path: C:\Users\2026\OneDrive\Desktop\.Net1\week2\Less-3\cw\WebApi
+2026-05-15 15:55:33.997 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/ - null null
+2026-05-15 15:55:34.060 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-05-15 15:55:34.073 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/ - 404 0 null 78.5629ms
+2026-05-15 15:55:34.087 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5187/, Response status code: 404
+2026-05-15 15:55:39.148 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/index.html - null null
+2026-05-15 15:55:39.250 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/index.html - 304 null null 102.8096ms
+2026-05-15 15:55:39.276 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/index.css - null null
+2026-05-15 15:55:39.279 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui-bundle.js - null null
+2026-05-15 15:55:39.280 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/index.js - null null
+2026-05-15 15:55:39.280 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui-standalone-preset.js - null null
+2026-05-15 15:55:39.280 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui.css - null null
+2026-05-15 15:55:39.297 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/index.js - 304 null null 16.8036ms
+2026-05-15 15:55:39.308 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/index.css - 304 null null 28.2861ms
+2026-05-15 15:55:39.308 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui-standalone-preset.js - 304 null null 28.4641ms
+2026-05-15 15:55:39.309 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui-bundle.js - 304 null null 29.3375ms
+2026-05-15 15:55:39.313 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui.css - 304 null null 32.8663ms
+2026-05-15 15:55:39.477 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/v1/swagger.json - null null
+2026-05-15 15:55:39.611 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 133.9474ms
+2026-05-15 15:55:44.178 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/api/(customers) - null null
+2026-05-15 15:55:44.189 +05:00 [INF] Executing endpoint 'WebApi.Controllers.CustomerController.GetCustomers (WebApi)'
+2026-05-15 15:55:44.224 +05:00 [INF] Route matched with {action = "GetCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[Infrastructure.Dtos.CustomerDto.GetCustomerDto]] GetCustomers() on controller WebApi.Controllers.CustomerController (WebApi).
+2026-05-15 15:55:44.785 +05:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[Infrastructure.Dtos.CustomerDto.GetCustomerDto, Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-15 15:55:44.824 +05:00 [INF] Executed action WebApi.Controllers.CustomerController.GetCustomers (WebApi) in 584.2355ms
+2026-05-15 15:55:44.831 +05:00 [INF] Executed endpoint 'WebApi.Controllers.CustomerController.GetCustomers (WebApi)'
+2026-05-15 15:55:44.837 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/api/(customers) - 200 null application/json; charset=utf-8 659.1956ms
+2026-05-15 15:56:05.445 +05:00 [INF] Application is shutting down...
+2026-05-15 15:56:13.228 +05:00 [INF] Now listening on: http://localhost:5187
+2026-05-15 15:56:13.289 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-15 15:56:13.292 +05:00 [INF] Hosting environment: Development
+2026-05-15 15:56:13.294 +05:00 [INF] Content root path: C:\Users\2026\OneDrive\Desktop\.Net1\week2\Less-3\cw\WebApi
+2026-05-15 15:56:14.612 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/ - null null
+2026-05-15 15:56:14.762 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-05-15 15:56:14.781 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/ - 404 0 null 171.7821ms
+2026-05-15 15:56:14.800 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5187/, Response status code: 404
+2026-05-15 15:56:19.988 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/index.html - null null
+2026-05-15 15:56:20.090 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/index.html - 304 null null 103.217ms
+2026-05-15 15:56:20.105 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui.css - null null
+2026-05-15 15:56:20.106 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/index.css - null null
+2026-05-15 15:56:20.106 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui-bundle.js - null null
+2026-05-15 15:56:20.107 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui-standalone-preset.js - null null
+2026-05-15 15:56:20.107 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/index.js - null null
+2026-05-15 15:56:20.133 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/index.js - 304 null null 25.2004ms
+2026-05-15 15:56:20.136 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/index.css - 304 null null 29.1991ms
+2026-05-15 15:56:20.136 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui.css - 304 null null 30.2263ms
+2026-05-15 15:56:20.136 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui-bundle.js - 304 null null 29.484ms
+2026-05-15 15:56:20.136 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/swagger-ui-standalone-preset.js - 304 null null 29.5821ms
+2026-05-15 15:56:20.255 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/swagger/v1/swagger.json - null null
+2026-05-15 15:56:20.406 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 151.0712ms
+2026-05-15 15:56:26.756 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5187/api/(cars) - null null
+2026-05-15 15:56:26.778 +05:00 [INF] Executing endpoint 'WebApi.Controllers.CarController.GetCars (WebApi)'
+2026-05-15 15:56:26.804 +05:00 [INF] Route matched with {action = "GetCars", controller = "Car"}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[Infrastructure.Dtos.CarDto.GetCarsDto]] GetCars() on controller WebApi.Controllers.CarController (WebApi).
+2026-05-15 15:56:27.238 +05:00 [ERR] Error retrieving cars
+2026-05-15 15:56:27.257 +05:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[Infrastructure.Dtos.CarDto.GetCarsDto, Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-15 15:56:27.299 +05:00 [INF] Executed action WebApi.Controllers.CarController.GetCars (WebApi) in 485.4512ms
+2026-05-15 15:56:27.305 +05:00 [INF] Executed endpoint 'WebApi.Controllers.CarController.GetCars (WebApi)'
+2026-05-15 15:56:27.309 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5187/api/(cars) - 200 null application/json; charset=utf-8 553.2312ms
+2026-05-15 16:06:21.150 +05:00 [INF] Application is shutting down...
